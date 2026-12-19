@@ -2,14 +2,14 @@
 // @name                GitHub local (zh-CN)
 // @name:zh-CN          GitHub 汉化脚本（自托管版）
 // @namespace           https://github.com/tomking990909/github-zh
-// @version             2.1.5
+// @version             2.1.6
 // @description         Translate GitHub.com UI into Simplified Chinese with a self-hosted dictionary; no third-party CDN, no outbound data.
 // @description:zh-CN   GitHub 汉化插件：词典自托管，无第三方 CDN，无数据外发
 // @author              IuLeoo (original), hardened by tomking990909
 // @match               https://github.com/*
 // @match               https://gist.github.com/*
 // @grant               GM_getResourceText
-// @resource            zh-CN https://cdn.jsdelivr.net/gh/tomking990909/github-zh@fc7b35bce773e7f191573b74f54001425f693132/locales/zh-CN.json
+// @resource            zh-CN https://cdn.jsdelivr.net/gh/tomking990909/github-zh@aa716efe1a90feb8fe3f58f0ee0303c5c033d721/locales/zh-CN.json
 // @run-at              document-idle
 // @downloadURL         https://cdn.jsdelivr.net/gh/tomking990909/github-zh@main/github-local.user.js
 // @updateURL           https://cdn.jsdelivr.net/gh/tomking990909/github-zh@main/github-local.user.js
